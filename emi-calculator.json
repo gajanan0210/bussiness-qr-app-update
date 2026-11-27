@@ -1,6 +1,6 @@
 {
-  "latest_version": "1.0.8",
-  "latest_build_number": 11,
+  "latest_version": "1.0.7",
+  "latest_build_number": 10,
   "is_force_update": false,
   "title": "New Update Available! 🚀",
   "message": "We have added exciting new features and improvements:\n• 1st Loan is now 100% Free to track forever\n• Full EMI schedule & months breakdown\n• Performance improvements & bug fixes",
@@ -8,7 +8,7 @@
   "min_supported_version": "1.0.5",
 
   "banner_ad": {
-    "is_enabled": true,
+    "is_enabled": false,
     "heading": "Boost Your Business with Custom QR Codes!",
     "subheading": "Generate custom payment & UPI QR codes for your shop in seconds.",
     "image_url": "",
