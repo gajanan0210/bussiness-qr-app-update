@@ -5,5 +5,23 @@
   "title": "New Update Available! 🚀",
   "message": "We have added exciting new features and improvements:\n• 1st Loan is now 100% Free to track forever\n• Full EMI schedule & months breakdown\n• Performance improvements & bug fixes",
   "play_store_url": "https://play.google.com/store/apps/details?id=com.emicalculator.loantracker",
-  "min_supported_version": "1.0.5"
+  "min_supported_version": "1.0.5",
+
+  "banner_ad": {
+    "is_enabled": false,
+    "heading": "Boost Your Business with Custom QR Codes!",
+    "subheading": "Generate custom payment & UPI QR codes for your shop in seconds.",
+    "image_url": "",
+    "button_text": "INSTALL NOW",
+    "action_url": "https://play.google.com/store/apps/details?id=com.emicalculator.loantracker"
+  },
+
+  "popup_ad": {
+    "is_enabled": false,
+    "title": "Special Promotion 🌟",
+    "message": "Discover our new app designed to manage your daily business invoices & QR payments easily.",
+    "image_url": "",
+    "button_text": "TRY FOR FREE",
+    "action_url": "https://play.google.com/store/apps/details?id=com.emicalculator.loantracker"
+  }
 }
