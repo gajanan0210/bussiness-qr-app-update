@@ -14,7 +14,7 @@
     "imageUrl": ""
   },
   "promoPopup": {
-    "enabled": true,
+    "enabled": false,
     "heading": "विशेष सूचना",
     "description": "बेहतर सुविधाओं और नए अपडेट के लिए नीचे दिए गए बटन पर क्लिक करें।",
     "buttonText": "आगे बढ़ें",
