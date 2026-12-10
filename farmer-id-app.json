@@ -10,7 +10,7 @@
   "appUrl": "https://play.google.com/store/apps/details?id=com.farmeridseva.farmer_id_seva",
   "forceUpdate": false,
   "bannerAd": {
-    "enabled": false,
+    "enabled": true,
     "imageUrl": "",
     "heading": "PM Kisan Samman Nidhi",
     "description": "Check your latest beneficiary status and e-KYC details directly.",
@@ -18,7 +18,7 @@
     "buttonLink": "https://pmkisan.gov.in/"
   },
   "popupAd": {
-    "enabled": false,
+    "enabled": true,
     "imageUrl": "",
     "heading": "Special Farmer Update",
     "description": "Explore state-wise Farmer ID services and AgriStack portals in one place.",
