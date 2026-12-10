@@ -1,0 +1,12 @@
+{
+  "latestVersion": "1.0.0",
+  "heading": "New Update Available",
+  "text": "A newer version of Farmer ID Seva is ready with updated state portals, smoother performance, and important improvements.",
+  "details": [
+    "Updated state-wise Farmer Registry & Farmer Details links",
+    "Improved in-app portal viewer & navigation",
+    "Bug fixes and performance enhancements"
+  ],
+  "appUrl": "https://play.google.com/store/apps/details?id=com.farmeridseva.farmer_id_seva",
+  "forceUpdate": false
+}
