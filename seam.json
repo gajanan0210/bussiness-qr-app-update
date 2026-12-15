@@ -1,0 +1,13 @@
+{
+  "latestVersion": "1.0.0",
+  "minSupportedVersion": "1.0.0",
+  "forceUpdate": false,
+  "title": "New Update Available",
+  "message": "A new version of Seam is now on Google Play with smoother performance and fresh improvements.",
+  "highlights": [
+    "Faster panoramic carousel rendering & export",
+    "Smoother studio tab transitions",
+    "Stability and bug fixes"
+  ],
+  "updateUrl": "https://play.google.com/store/apps/details?id=com.seamstudio.seam_studio"
+}
