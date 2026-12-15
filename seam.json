@@ -19,7 +19,7 @@
     "buttonUrl": "https://play.google.com/store/apps/details?id=your.other.app"
   },
   "popupAd": {
-    "enabled": true,
+    "enabled": false,
     "imageUrl": "https://picsum.photos/seed/picsum/200/300",
     "heading": "Special Announcement",
     "description": "Check out our latest creative studio tools and templates.",
