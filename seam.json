@@ -1,6 +1,6 @@
 {
-  "latestVersion": "1.0.0",
-  "minSupportedVersion": "1.0.0",
+  "latestVersion": "1.0.1",
+  "minSupportedVersion": "1.0.1",
   "forceUpdate": false,
   "title": "New Update Available",
   "message": "A new version of Seam is now on Google Play with smoother performance and fresh improvements.",
@@ -9,5 +9,21 @@
     "Smoother studio tab transitions",
     "Stability and bug fixes"
   ],
-  "updateUrl": "https://play.google.com/store/apps/details?id=com.seamstudio.seam_studio"
+  "updateUrl": "https://play.google.com/store/apps/details?id=com.seamstudio.seam_studio",
+  "bannerAd": {
+    "enabled": true,
+    "imageUrl": "https://picsum.photos/seed/picsum/200/300",
+    "heading": "Try Our New App",
+    "description": "Create QR business cards & flyers in seconds.",
+    "buttonText": "Open",
+    "buttonUrl": "https://play.google.com/store/apps/details?id=your.other.app"
+  },
+  "popupAd": {
+    "enabled": true,
+    "imageUrl": "https://picsum.photos/seed/picsum/200/300",
+    "heading": "Special Announcement",
+    "description": "Check out our latest creative studio tools and templates.",
+    "buttonText": "Explore Now",
+    "buttonUrl": "https://play.google.com/store/apps/details?id=your.other.app"
+  }
 }
